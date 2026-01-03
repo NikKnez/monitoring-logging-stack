@@ -1,0 +1,10 @@
+# Application targets
+# Add your application endpoints here
+
+# Example:
+# - targets:
+#     - 'app1:8080'
+#     - 'app2:8080'
+#   labels:
+#     env: 'development'
+#     team: 'backend'

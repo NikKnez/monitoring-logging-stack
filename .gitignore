@@ -1,0 +1,25 @@
+# Data directories
+prometheus-data/
+grafana-data/
+loki-data/
+alertmanager-data/
+
+# Backups
+backups/
+
+# Logs
+*.log
+
+# Sensitive
+*.key
+*.pem
+secrets/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
